@@ -1,7 +1,53 @@
 # Docker
 
 ## Inleiding
+
+### Wat is Docker?
+
+Docker is een platform waarmee je applicaties kan uitvoeren in containers. Een container bevat alles wat een applicatie nodig heeft om te draaien, zoals code en configuratie.
+
+Hierdoor kan een applicatie overal hetzelfde werken en is het probleem opgelost,
+> "Bij mij werkt het wel en ik weet niet waarom niet bij jou".
+
+---
+
+### Waarom wordt Docker gebruikt?
+
+Docker wordt gebruikt om ervoor te zorgen dat applicaties overal op dezelfde manier werken. 
+Dit voorkomt problemen waarbij een applicatie op de ene computer wel werkt, maar op een andere niet. 
+Met Docker krijgt iedereen dezelfde containers en configuratie, waardoor samenwerking eenvoudiger en consistenter wordt.
+
+---
+
+### Historische context
+
+Docker werd gelanceerd in 2013 door Docker Inc.
+
+Voor Docker werden vooral Virtual Machines gebruikt om applicaties te draaien en te isoleren. Dit werkte goed, maar was zwaar omdat elke Virtual Machine een volledig besturingssysteem nodig had.
+
+Hierdoor duurde het opstarten langer en gebruikte het veel meer resources zoals CPU en geheugen.
+
+Docker heeft dit probleem opgelost door gebruik te maken van containers. Containers zijn veel lichter omdat ze het besturingssysteem van de host delen in plaats van een volledig eigen besturingssysteem te gebruiken.
+
+Hierdoor starten ze sneller op en gebruiken ze minder systeembronnen, terwijl ze toch geïsoleerd blijven van elkaar.
+
+Een bijkomend voordeel is dat als een container niet goed werkt of defect is, deze meestal gewoon verwijderd en opnieuw aangemaakt kan worden zonder problemen. Dit maakt het werken met Docker flexibel en efficiënt.
+
+---
+
+
+---
 ## Installatie
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/36c147a4-0ef9-46d8-9a1d-23e2a5bc1219" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d5c3dd09-6ca8-4fe2-aeed-90da14c69bcc" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/dbea6ddf-e0fd-4309-998b-7f54427168b2" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/4cdec4e1-3b95-4184-a6cc-cb281f581704" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/1d9eefd8-ad87-411e-a61e-d00a5ba2b5c6" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/8ecc347b-6397-4693-a5bb-dfffb85f7b9f" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/a5a15eba-cc13-4be4-a599-4e821125bd53" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d900700d-7a84-4bae-91bc-f653581bdac2" />
+
+
 ## Basis-Commando's
 ```
 docker --version
