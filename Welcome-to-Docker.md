@@ -164,7 +164,7 @@ docker ps -a
 ---
 
 ### Ubuntu Commando's
-### Wanneer je in de Ubuntu container zit, kan je deze Linux-commando’s gebruiken:
+Wanneer je in de Ubuntu container zit, kan je deze Linux-commando’s gebruiken:
 Bestanden bekijken die in de container zitten.
 ```
 ls
