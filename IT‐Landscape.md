@@ -1,5 +1,4 @@
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bcb583b1-181b-43ea-8d17-680c2d071a2f" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/cc4f4c52-7097-4d17-9b0c-9e0f93b3a415" />
 
 ## Navigatie
 
