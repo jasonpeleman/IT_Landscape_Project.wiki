@@ -3,13 +3,12 @@
 
 ## Inleiding
 
-### Wat is CMS?
-
-
----
-
 ### Welke CMS en waarom?
 
+WordPress is een Content Management System (CMS) waarmee je websites kan bouwen zonder veel te coderen. Het wordt vaak gebruikt voor blogs, portfolio’s en bedrijfswebsites.
+
+Ik heb gekozen voor WordPress omdat het een van de eenvoudigste CMS-systemen is en snel kan worden opgezet met Docker.
+In vergelijking met Drupal en Joomla is WordPress gebruiksvriendelijker en kan je snel een website bouwen met behulp van themes en plugins.
 
 ---
 
