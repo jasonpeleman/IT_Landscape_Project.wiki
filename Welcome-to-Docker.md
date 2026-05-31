@@ -12,7 +12,7 @@ Hierdoor kan een applicatie overal hetzelfde werken en is het probleem opgelost,
 
 ---
 
-### Waarom wordt Docker gebruikt?
+### Waarvoor wordt Docker gebruikt?
 
 Docker wordt gebruikt om ervoor te zorgen dat applicaties overal op dezelfde manier werken. 
 Dit voorkomt problemen waarbij een applicatie op de ene computer wel werkt, maar op een andere niet. 
