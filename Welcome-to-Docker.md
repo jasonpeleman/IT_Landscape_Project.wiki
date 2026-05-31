@@ -24,13 +24,13 @@ Met Docker krijgt iedereen dezelfde containers en configuratie, waardoor samenwe
 
 Docker werd gelanceerd in 2013 door Docker Inc.
 
-Voor Docker werden vooral Virtual Machines gebruikt om applicaties te draaien en te isoleren. Dit werkte goed, maar was zwaar omdat elke Virtual Machine een volledig besturingssysteem nodig had.
+Voor Docker werden vooral Virtual Machines gebruikt om applicaties te draaien en te isoleren. Dit werkte goed, maar was zwaar omdat elke `Virtual Machine` een volledig besturingssysteem nodig had.
 
 Hierdoor duurde het opstarten langer en gebruikte het veel meer resources zoals CPU en geheugen.
 
 Docker heeft dit probleem opgelost door gebruik te maken van containers. Containers zijn veel lichter omdat ze het besturingssysteem van de host delen in plaats van een volledig eigen besturingssysteem te gebruiken.
 
-Hierdoor starten ze sneller op en gebruiken ze minder systeembronnen, terwijl ze toch geïsoleerd blijven van elkaar.
+Hierdoor starten containers sneller op en gebruiken ze minder systeembronnen, maar blijven ze toch gescheiden van elkaar.
 
 Een bijkomend voordeel is dat als een container niet goed werkt of defect is, deze meestal gewoon verwijderd en opnieuw aangemaakt kan worden zonder problemen. Dit maakt het werken met Docker flexibel en efficiënt.
 
