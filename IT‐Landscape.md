@@ -3,6 +3,6 @@
 ## Navigatie
 
 - [Docker](Welcome-to-Docker)
-- [CMS - Wordpress](Welcome-to-CMS---Wordpress)
+- [CMS - Wordpress](Welcome-to-CMS)
 - [MongoDB](Welcome-to-MongoDB)
 
