@@ -1,6 +1,6 @@
 ## 🧭 Navigatie
 
-- [Docker](Docker)
+- [Welcome to Docker](Welcome to Docker)
 - [Docker Compose](Docker-Compose)
 - [WordPress CMS](WordPress)
 
