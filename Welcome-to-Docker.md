@@ -93,14 +93,16 @@ wsl --update
 
 ---
 **Stap 7**
+
 Als er staat dat alles al geïnstalleerd is, kan je gewoon op Try Again klikken.
 
 <img width="1000" alt="step7" src="https://github.com/user-attachments/assets/a5a15eba-cc13-4be4-a599-4e821125bd53" />
 
 ---
 **Stap 8**
-🎉 Klaar!
+
 Proficiat, Docker Desktop is nu geïnstalleerd en klaar om te gebruiken.
+
 <img width="1000" alt="step8" src="https://github.com/user-attachments/assets/5b901dba-c8f7-4f9e-b901-7fa1a6eb9dce" />
 
 
