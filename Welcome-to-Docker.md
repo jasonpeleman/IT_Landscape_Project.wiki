@@ -1,4 +1,5 @@
-# Docker
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1fbbf164-e504-4087-9ae1-385191474ed2" />
 
 ## Inleiding
 
