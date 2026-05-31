@@ -113,57 +113,81 @@ Hier zien we een aantal basiscommando’s die je kan gebruiken om Docker te gebr
 ---
 
 Om de huidige versie van Docker te controleren, gebruik je:
+
 ```
 docker --version
 ```
+
 `docker` start het Docker programma.
 `--version` vraagt de geïnstalleerde versie op.
+
 ---
+
 Om verder te werken met Docker maken we gebruik van een commando om een Docker image van Docker Hub te downloaden naar onze computer:
+
 ```
 docker pull ubuntu
 ```
+
 `pull` download een image van Docker Hub.
 `ubuntu` naam van de image.
+
 ---
+
 Met dit commando start je een Ubuntu container:
+
 ```
 docker run -it ubuntu
 ```
+
 `run` start een container.
 `-it` interactive terminal.
 `ubuntu` image die gebruikt wordt.
+
 ---
+
 Actieve en vorige containers bekijken
+
 ```
 docker ps -a
 ```
+
 `ps` toont containers.
 `-a` toont de actieve + gestopte containers.
+
 ---
+
 ### Ubuntu Commando's
 ### Wanneer je in de Ubuntu container zit, kan je deze Linux-commando’s gebruiken:
 Bestanden bekijken die in de container zitten.
 ```
 ls
 ```
+
 `ls` lijst van mappen en bestanden.
+
 ---
+
 Tekstbestand aanmaken met de tekst "Hallo Docker" in.
 ```
 echo "Hallo Docker" > test.txt
 ```
+
 `echo` print tekst.
 `" "` de tekst die geschreven wordt.
 `>` stuurt output naar een bestand.
 `test.txt` naam van het bestand.
+
 ---
+
 Weergeven wat er in het test.txt bestand zit
 ```
 cat test.txt
 ```
+
 `cat` toont inhoud van een bestand.
 `test.txt` bestand dat gelezen wordt.
+
 ## Dockerfile
 ## Docker Compose
 
