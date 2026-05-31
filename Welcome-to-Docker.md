@@ -120,6 +120,7 @@ docker --version
 
 `docker` start het Docker programma.
 `--version` vraagt de geïnstalleerde versie op.
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/fd42d542-7b15-43db-bba6-2ecddd1a4a13" />
 
 ---
 
@@ -131,6 +132,7 @@ docker pull ubuntu
 
 `pull` download een image van Docker Hub.
 `ubuntu` naam van de image.
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/facab4b1-2a27-41b3-81d9-698d329ba28e" />
 
 ---
 
@@ -143,6 +145,7 @@ docker run -it ubuntu
 `run` start een container.
 `-it` interactive terminal.
 `ubuntu` image die gebruikt wordt.
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/eaae9ad7-2c15-4945-ab19-160484d207b8" />
 
 ---
 
@@ -154,6 +157,7 @@ docker ps -a
 
 `ps` toont containers.
 `-a` toont de actieve + gestopte containers.
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c9a9d18f-ed0e-43e8-a2b2-6e6c2f26bdd1" />
 
 ---
 
@@ -165,6 +169,7 @@ ls
 ```
 
 `ls` lijst van mappen en bestanden.
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/de3681f5-1764-49e1-ad98-806e97a703e1" />
 
 ---
 
@@ -187,8 +192,48 @@ cat test.txt
 
 `cat` toont inhoud van een bestand.
 `test.txt` bestand dat gelezen wordt.
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/2b978196-4357-402c-b70f-bd2bdcf4d3a2" />
+
+---
 
 ## Dockerfile
+
+Een Dockerfile is een tekstbestand waarin beschreven wordt hoe een Docker image opgebouwd moet worden. Docker voert de instructies in het bestand stap voor stap uit om een image aan te maken.
+
+---
+
+Voorbeeld Dockerfile
+
+```
+
+FROM ubuntu:20.04 
+RUN apt-get update && apt-get install -y curl && apt-get clean 
+CMD ["bash"]
+```
+
+**Uitleg**
+
+Elke Dockerfile begint met FROM, dus zegt welke basis image gebruikt wordt
+`ubuntu:20.04` gebruikt Ubuntu versie 20.04.
+
+---
+
+RUN is de instructie die gegeven wordt bij het aanmaken van een image.
+
+`apt-get update` werkt de pakketlijsten bij.
+
+`apt-get install -y curl` installeert het programma curl.
+
+`apt-get clean` verwijdert tijdelijke bestanden om de image kleiner te maken.
+
+---
+
+CMD zegt wat er moet gebeuren nadat de image gemaakt is.
+
+`bash` opent een Linux terminal.
+
+---
+
 ## Docker Compose
 
 
