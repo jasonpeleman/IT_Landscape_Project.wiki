@@ -205,7 +205,6 @@ Een Dockerfile is een tekstbestand waarin beschreven wordt hoe een Docker image 
 Voorbeeld Dockerfile
 
 ```
-
 FROM ubuntu:20.04 
 RUN apt-get update && apt-get install -y curl && apt-get clean 
 CMD ["bash"]
@@ -236,4 +235,54 @@ CMD zegt wat er moet gebeuren nadat de image gemaakt is.
 
 ## Docker Compose
 
+Docker Compose is een tool waarmee je meerdere containers tegelijk kan beheren met één bestand.
 
+In plaats van meerdere `docker run` commando’s te gebruiken, beschrijf je alles in een YAML-bestand.
+
+Daarna kan je met één commando alles starten of stoppen.
+
+---
+
+Voorbeeld Docker compose
+
+```
+services:
+  ubuntu:
+    image: ubuntu
+    container_name: ubuntu-container
+    tty: true
+    stdin_open: true
+```
+
+`image: ubuntu` gebruikt de officiële Ubuntu image
+
+`container_name` geeft de container een naam
+
+`tty: true` zorgt ervoor dat je een terminal krijgt
+
+`stdin_open: true` laat toe om input te geven (interactief)
+
+
+Ubuntu wordt in Compose alleen gebruikt als test omgeving
+
+**Container starten**
+
+```
+docker compose up
+```
+
+---
+
+**Container stoppen**
+
+```
+docker compose down
+```
+
+---
+
+**Als je interactief wil werken:**
+
+```
+docker exec -it ubuntu-container bash
+```
