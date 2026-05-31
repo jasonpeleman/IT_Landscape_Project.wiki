@@ -19,13 +19,18 @@ Themes bepalen het design van de website. Ze zorgen voor de layout, kleuren en s
 
 bijoorbeeld: Astra, OceanWP
 
+---
+
 **Plugins**
 
 Plugins zijn uitbreidingen die extra functies toevoegen aan WordPress, zoals contactformulieren, SEO-tools of page builders.
 
 bijoorbeeld: Elementor,Contact Form 7
 
+---
+
 **Pages vs Posts**
+
 Pages: statische inhoud
 Posts: dynamische content
 
