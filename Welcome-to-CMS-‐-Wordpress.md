@@ -1,5 +1,4 @@
-
-<img />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2bc137d3-93e9-4c5b-ad66-187008a19ae3" />
 
 ## Inleiding
 
