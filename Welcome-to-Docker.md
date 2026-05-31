@@ -36,18 +36,72 @@ Een bijkomend voordeel is dat als een container niet goed werkt of defect is, de
 
 ---
 
+### Huidige toepassingen van Docker
+
+Docker wordt vandaag veel gebruikt in de softwarewereld en in cloudomgevingen.
+
+Het wordt vooral gebruikt om applicaties snel en betrouwbaar te ontwikkelen, testen en uit te rollen.
 
 ---
 ## Installatie
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/36c147a4-0ef9-46d8-9a1d-23e2a5bc1219" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d5c3dd09-6ca8-4fe2-aeed-90da14c69bcc" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/dbea6ddf-e0fd-4309-998b-7f54427168b2" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/4cdec4e1-3b95-4184-a6cc-cb281f581704" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/1d9eefd8-ad87-411e-a61e-d00a5ba2b5c6" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/8ecc347b-6397-4693-a5bb-dfffb85f7b9f" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/a5a15eba-cc13-4be4-a599-4e821125bd53" />
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d900700d-7a84-4bae-91bc-f653581bdac2" />
+###1
+Om met Docker te kunnen werken, moet je eerst Docker Desktop installeren op je computer. Dit programma zorgt ervoor dat je containers kan maken, beheren en uitvoeren. In de volgende stappen wordt uitgelegd hoe je Docker installeert.
 
+Om te beginnen ga je naar de officiële website van Docker om het installatiebestand te downloaden:
+
+> https://www.docker.com/products/docker-desktop/
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/36c147a4-0ef9-46d8-9a1d-23e2a5bc1219" />
+
+---
+
+Als de download klaar is, open je het `.exe` bestand.
+
+Je hoeft niets aan te passen, je kan gewoon op **OK** klikken.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d5c3dd09-6ca8-4fe2-aeed-90da14c69bcc" />
+
+---
+
+Na de installatie heeft het programma een herstart nodig. Je kan dit meteen doen of later, maar uiteindelijk moet je computer herstart worden.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/dbea6ddf-e0fd-4309-998b-7f54427168b2" />
+
+---
+
+Wanneer de computer opnieuw is opgestart, opent Docker Desktop automatisch. Er verschijnt ook een terminal waarin gevraagd wordt om Linux (WSL) te installeren.
+
+Je moet hier gewoon een toets indrukken en daarna op **Accept** klikken in Docker.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/4cdec4e1-3b95-4184-a6cc-cb281f581704" />
+
+---
+
+Wanneer Linux correct is geïnstalleerd, mag je de terminal sluiten. In Docker Desktop hoef je niet verplicht in te loggen, je kan dit overslaan.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/1d9eefd8-ad87-411e-a61e-d00a5ba2b5c6" />
+
+---
+
+Bij het openen kan het zijn dat je een melding krijgt. Je kan rechtsonder op het icoontje `>_` klikken om een terminal te openen en het volgende commando uitvoeren:
+
+```
+wsl --update
+```
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/8ecc347b-6397-4693-a5bb-dfffb85f7b9f" />
+
+---
+
+Als er staat dat alles al geïnstalleerd is, kan je gewoon op Try Again klikken.
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/a5a15eba-cc13-4be4-a599-4e821125bd53" />
+
+---
+
+🎉 Klaar!
+Proficiat, Docker Desktop is nu geïnstalleerd en klaar om te gebruiken.
+
+---
 
 ## Basis-Commando's
 ```
