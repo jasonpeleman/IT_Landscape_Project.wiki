@@ -108,6 +108,11 @@ docker compose up -d
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/638cafdf-c659-4f2a-b769-246dd41ae17e" />
 
 ---
+
+Bij problemen van het opstarten of aanmaken van de files, kan je surfen naar `https://github.com/docker/awesome-compose/tree/master/official-documentation-samples/wordpress/`. Hier staat alles in detail uitgelegd wat je kan doen.
+
+---
+
 **Stap 3**
 
 Om naar wordpress te gaan ga je in een browser naar keuze en surf je naar `http://localhost:80`.
