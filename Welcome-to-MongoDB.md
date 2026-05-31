@@ -5,19 +5,29 @@
 
 ### Wat is MongoDB?
 
-
+MongoDB is een NoSQL database die gegevens opslaat in documenten in plaats van tabellen. Hierdoor is de database flexibel en geschikt voor toepassingen waarbij de structuur van de gegevens regelmatig kan veranderen.
 
 ---
 
 ### Voordelen van NoSQL database?
 
-
+- Flexibiliteit door de afwezigheid van tabellen.
+- Kan gemakkelijk meegroeien wanneer er meer gebruikers of data bijkomen.
+- Werkt snel, ook wanneer er veel gegevens opgeslagen worden.
+- Wordt vaak gebruikt voor moderne websites en webapplicaties.
 
 ---
 
 ### Toepassing in de Praktijk
 
+MongoDB wordt vaak gebruikt voor webapplicaties, mobiele applicaties en cloudplatformen. Dankzij de flexibele datastructuur is het geschikt voor toepassingen waarbij veel gegevens verwerkt en opgeslagen moeten worden.
 
+Enkele bedrijven die MongoDB gebruiken zijn:
+ - **Retail & E-commerce:** Walmart (voor het beheer van de enorme productcatalogus) en eBay.
+- **Financiële sector:** Goldman Sachs, Mastercard en Coinbase.
+- **Technologie & Telecom:** Cisco, Verizon en Zendesk.
+- **Logistiek & Transport:** Toyota.
+- **Gezondheidszorg:** Novo Nordisk
 
 ---
 ## Installatie
